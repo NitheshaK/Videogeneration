@@ -1,0 +1,86 @@
+{
+  "project_id": "why-airplane-windows-are-never-square",
+  "assets": [
+    {
+      "id": "voiceover_final",
+      "type": "audio",
+      "path": "production/inputs/voiceover.mp3",
+      "source": "edge-tts (en-US-AndrewNeural, rate +12%)",
+      "license": "Generated for this project via Microsoft Edge TTS endpoint",
+      "duration_seconds": 60.192,
+      "verified": true
+    },
+    {
+      "id": "three_runtime",
+      "type": "library",
+      "path": "production/source/node_modules/three",
+      "source": "npm package three",
+      "license": "MIT",
+      "verified": true
+    },
+    {
+      "id": "brushed_aluminum_pbr",
+      "type": "procedural_texture",
+      "path": "production/source/scene.js",
+      "source": "Original procedural canvas albedo/roughness/bump generator",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "fuselage_panel_square",
+      "type": "procedural_3d",
+      "path": "production/source/scene.js",
+      "source": "ExtrudeGeometry beveled aluminum panel with sharp 90° cutout and custom FEA stress shader",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "fuselage_panel_oval",
+      "type": "procedural_3d",
+      "path": "production/source/scene.js",
+      "source": "ExtrudeGeometry beveled aluminum panel with rounded stadium/oval cutout and uniform flow shader",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "rivets_ring",
+      "type": "procedural_3d",
+      "path": "production/source/scene.js",
+      "source": "InstancedMesh countersunk aircraft rivets along panel seams and window perimeter",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "stress_flow_tubes_square",
+      "type": "procedural_3d",
+      "path": "production/source/scene.js",
+      "source": "Parametric CatmullRomCurve3 tubes bending sharply and crowding at 90° corners with animated pulse shader",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "stress_flow_tubes_oval",
+      "type": "procedural_3d",
+      "path": "production/source/scene.js",
+      "source": "Parametric CatmullRomCurve3 streamlines gliding smoothly around oval perimeter",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "crack_mesh_group",
+      "type": "procedural_3d",
+      "path": "production/source/scene.js",
+      "source": "Seeded branching jagged fracture ribbons growing from sharp corner stress points",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "procedural_sfx_bgm",
+      "type": "audio_procedural",
+      "path": "production/source/generate_audio_mix.py",
+      "source": "Original synthesized ambient bed and action SFX (no copyrighted music)",
+      "license": "Original project work",
+      "verified": false
+    }
+  ]
+}

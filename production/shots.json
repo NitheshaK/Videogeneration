@@ -1,0 +1,121 @@
+{
+  "project_id": "why-airplane-windows-are-never-square",
+  "style_profile_id": 5,
+  "style_profile_path": "styles/05-zack-d-films.md",
+  "total_duration_seconds": 60.2,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "preview_window": {
+    "start_seconds": 22.0,
+    "end_seconds": 32.0,
+    "duration_seconds": 10.0,
+    "reason": "Core scientific visual proof (Shot 5): riveted aluminum square-window panel, animated 3D stress flow lines bunching at 90-degree corners, FEA thermal stress ramp, branching crack propagation, macro camera arc, and minimal engineering callouts."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start_seconds": 0.0,
+      "end_seconds": 4.308,
+      "narration": "If you put a square window on a modern jet, it could tear the plane apart mid-flight.",
+      "narrative_purpose": "Immediate visual hook showing danger of sharp square window corners.",
+      "scene_id": "panel_sim_stage",
+      "asset_ids": ["fuselage_panel_square", "rivets_ring", "stress_flow_tubes_square", "crack_mesh_group", "grid_stage"],
+      "camera": "Low-angle 3/4 macro push-in toward glowing top-right 90° corner.",
+      "lighting": "Dramatic studio cool key + rim + pulsing red-orange corner stress emissive.",
+      "graphic_overlays": ["SQUARE WINDOW", "STRESS FAILURE"],
+      "audio_cues": ["sub_boom_hook", "metallic_creak_low"]
+    },
+    {
+      "id": "S02",
+      "start_seconds": 4.308,
+      "end_seconds": 8.945,
+      "narration": "Every time an airliner climbs to cruising altitude, the air outside gets dangerously thin.",
+      "narrative_purpose": "Establish high-altitude flight context and thinning exterior air.",
+      "scene_id": "altitude_flight",
+      "asset_ids": ["fuselage_cylinder", "cloud_wisps", "air_particles_ext"],
+      "camera": "Smooth tracking side-to-3/4 arc along climbing fuselage.",
+      "lighting": "High-altitude sunlight key with crisp sky hemisphere fill.",
+      "graphic_overlays": ["35,000 FT", "LOW OUTSIDE PRESSURE"],
+      "audio_cues": ["jet_wind_whoosh"]
+    },
+    {
+      "id": "S03",
+      "start_seconds": 8.945,
+      "end_seconds": 14.827,
+      "narration": "To keep you breathing, the cabin is pumped with pressure—making the entire aluminum fuselage gently expand like a balloon.",
+      "narrative_purpose": "Cutaway demonstration of internal cabin pressurization expanding the skin.",
+      "scene_id": "pressurization_cutaway",
+      "asset_ids": ["fuselage_cutaway_ribs", "air_particles_int", "pressure_arrows"],
+      "camera": "Cutaway medium shot looking into the ring frames as hull expands.",
+      "lighting": "Cool metallic interior fill with bright cyan pressure glow.",
+      "graphic_overlays": ["CABIN PRESSURIZED", "HULL EXPANDS"],
+      "audio_cues": ["pressurize_swell"]
+    },
+    {
+      "id": "S04",
+      "start_seconds": 14.827,
+      "end_seconds": 21.490,
+      "narration": "On every landing, it shrinks back down. Repeat that cycle thousands of times, and the metal starts to feel every ounce of tension.",
+      "narrative_purpose": "Show cyclic inflation/deflation leading to cumulative metal fatigue.",
+      "scene_id": "pressurization_cutaway",
+      "asset_ids": ["fuselage_cutaway_ribs", "air_particles_int", "pressure_arrows"],
+      "camera": "Side dolly tracking rhythmic radial expansion and contraction.",
+      "lighting": "Shifting subtle amber fatigue pulse synced to pressure cycles.",
+      "graphic_overlays": ["FLIGHT CYCLES", "METAL FATIGUE"],
+      "audio_cues": ["cycle_pulse_1", "cycle_pulse_2", "metal_stress_hum"]
+    },
+    {
+      "id": "S05",
+      "start_seconds": 21.490,
+      "end_seconds": 32.773,
+      "narration": "Now watch what happens with a sharp, square cutout. As the metal stretches, the lines of stress can't turn easily—they slam together right at those ninety-degree corners, multiplying the force until tiny cracks begin to form.",
+      "narrative_purpose": "Core physical proof of stress concentration and crack initiation at 90° corners.",
+      "scene_id": "panel_sim_stage",
+      "asset_ids": ["fuselage_panel_square", "rivets_ring", "stress_flow_tubes_square", "crack_mesh_group", "grid_stage"],
+      "camera": "Starts front-3/4 wide panel framing, sweeps cleanly into macro oblique close-up on the upper-right 90° corner.",
+      "lighting": "Blue engineering simulation stage with physically plausible brushed aluminum reflections and dynamic FEA corner heat glow.",
+      "graphic_overlays": ["90° CORNER", "STRESS CONCENTRATION", "CRACK INITIATION"],
+      "audio_cues": ["tension_riser", "stress_ping", "micro_crack_snap"]
+    },
+    {
+      "id": "S06",
+      "start_seconds": 32.773,
+      "end_seconds": 43.075,
+      "narration": "In the 1950s, early jetliners like the de Havilland Comet had nearly square openings. Under repeated flights, fatigue cracks spread from the sharp corners—leading to devastating failures.",
+      "narrative_purpose": "Ground the physics in the historical 1950s de Havilland Comet fatigue failures.",
+      "scene_id": "comet_panel",
+      "asset_ids": ["comet_fuselage_row", "rivets_ring", "crack_mesh_group"],
+      "camera": "Forensic dolly-in along vintage square cabin windows to corner crack.",
+      "lighting": "Desaturated steel-blue historical studio grade with rim highlights.",
+      "graphic_overlays": ["1950s • COMET ERA", "FATIGUE FRACTURE"],
+      "audio_cues": ["low_pulse_somber", "crack_spread_creak"]
+    },
+    {
+      "id": "S07",
+      "start_seconds": 43.075,
+      "end_seconds": 52.104,
+      "narration": "Engineers solved it with a curve. Around a rounded window, those stress lines glide smoothly along the edge, spreading the pressure evenly instead of piling it onto one weak point.",
+      "narrative_purpose": "Direct vertical 9:16 side-by-side comparison proving rounded corners distribute load.",
+      "scene_id": "comparison_stage",
+      "asset_ids": ["fuselage_panel_square", "fuselage_panel_oval", "stress_flow_tubes_square", "stress_flow_tubes_oval", "grid_stage"],
+      "camera": "Balanced vertical stacked framing (Square top vs. Rounded bottom) with gentle parallax.",
+      "lighting": "Crisp neutral-blue simulation studio lighting contrasting red hotspot vs. cool cyan/emerald flow.",
+      "graphic_overlays": ["SQUARE • HIGH STRESS", "ROUNDED • EVEN FLOW"],
+      "audio_cues": ["soft_whoosh_resolve", "harmonic_chime"]
+    },
+    {
+      "id": "S08",
+      "start_seconds": 52.104,
+      "end_seconds": 60.200,
+      "narration": "That's why modern windows are smooth ovals—built to flex, share the load, and survive tens of thousands of flights without ever giving a crack a place to start.",
+      "narrative_purpose": "Clean modern engineering payoff with multi-pane oval window detail.",
+      "scene_id": "hero_oval_window",
+      "asset_ids": ["modern_oval_hero", "stress_flow_tubes_oval", "sky_backdrop"],
+      "camera": "Hero macro orbit pulling back to frame the intact oval window over high-altitude sky.",
+      "lighting": "Warm sunlight edge rim + clean brushed aluminum sheen + serene cyan load flow.",
+      "graphic_overlays": ["MODERN OVAL WINDOW", "BUILT FOR 10,000+ FLIGHTS"],
+      "audio_cues": ["outro_pad_resolve"]
+    }
+  ]
+}

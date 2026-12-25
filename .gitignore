@@ -1,0 +1,9 @@
+production/source/node_modules/
+production/source/*.wav
+production/previews/frames_*/
+production/final/frames_*/
+production/previews/*.mp4
+production/final/*.mp4
+production/inputs/*.mp3
+__pycache__/
+*.pyc

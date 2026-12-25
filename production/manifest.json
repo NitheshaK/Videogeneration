@@ -1,0 +1,121 @@
+{
+  "project_id": "why-airplane-windows-are-never-square",
+  "stage": "approved",
+  "revision": 1,
+  "inputs": {
+    "topic": "Why Airplane Windows Are Never Square",
+    "script": "production/script.md",
+    "voiceover": "production/inputs/voiceover.mp3",
+    "references": [],
+    "creative_brief": "Style 05 (Zack D. Films) semi-realistic 3D physical demonstration, 60s target, 9:16 vertical."
+  },
+  "format": {
+    "duration_seconds": 60.192,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "preset",
+    "instructions": null,
+    "delegated": [
+      "lighting",
+      "camera_blocking",
+      "color_grading",
+      "transitions",
+      "sfx_cues"
+    ],
+    "profile_id": 5,
+    "profile_path": "styles/05-zack-d-films.md",
+    "overrides": []
+  },
+  "dependencies": [
+    "python3 3.12.16",
+    "node v22.23.5",
+    "ffmpeg 6.1.1-3ubuntu5",
+    "ffprobe 6.1.1-3ubuntu5",
+    "google-chrome",
+    "playwright (python + cli)",
+    "PIL",
+    "edge-tts",
+    "three (local npm)"
+  ],
+  "assets_registry": "production/assets.json",
+  "shot_plan": "production/shots.json",
+  "transcript": "production/transcript.json",
+  "preview": {
+    "path": "/home/antigravity/NitheshaK/Videogeneration/production/previews/preview_22s_32s.mp4",
+    "sha256": "65a3b2017da785d5a091d60026c7fa7dd32957293f33ddc0b1f69dc845d20f96",
+    "project_fingerprint": "f1b54770a755d9c9a128a1483b17164434bbdfb29659ab95742839d982a83210"
+  },
+  "approval": {
+    "sha256": "65a3b2017da785d5a091d60026c7fa7dd32957293f33ddc0b1f69dc845d20f96",
+    "project_fingerprint": "f1b54770a755d9c9a128a1483b17164434bbdfb29659ab95742839d982a83210",
+    "evidence": "Approved",
+    "recorded_at": "2026-12-25T13:57:15.482651+00:00"
+  },
+  "final": {
+    "path": "production/final/why_airplane_windows_are_never_square.mp4",
+    "duration_seconds": 60.2,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "nb_frames": 1806,
+    "video_codec": "h264 (yuv420p, 3.60 Mbps)",
+    "audio_codec": "aac (44100 Hz mono, 166.6 kbps)",
+    "file_size_bytes_approx": "28M",
+    "media_check_passed": true
+  },
+  "qa": "production/qa/qa-report.md",
+  "blockers": [],
+  "qa_gates": {
+    "G0": {
+      "status": "PASS",
+      "evidence": [
+        "production/transcript.json",
+        "production/shots.json",
+        "production/assets.json"
+      ]
+    },
+    "G1": {
+      "status": "PASS",
+      "evidence": [
+        "production/qa/g1_preview_start.png",
+        "production/qa/g1_comparison_stacked.png",
+        "production/qa/g1_hero_oval.png"
+      ]
+    },
+    "G2": {
+      "status": "PASS",
+      "evidence": [
+        "production/qa/g2_preview_stress.png",
+        "production/qa/g2_preview_crack.png"
+      ]
+    },
+    "G3": {
+      "status": "PASS",
+      "evidence": [
+        "production/previews/preview_22s_32s.mp4"
+      ]
+    },
+    "G4": {
+      "status": "PASS",
+      "evidence": [
+        "production/final/why_airplane_windows_are_never_square.mp4",
+        "production/qa/final_check_s01.png",
+        "production/qa/final_check_s03.png",
+        "production/qa/final_check_s06.png"
+      ]
+    }
+  },
+  "approval_inputs": [
+    "script.md",
+    "inputs/voiceover.mp3",
+    "shots.json",
+    "assets.json",
+    "source/index.html",
+    "source/scene.js",
+    "source/generate_audio_mix.py",
+    "source/render.py"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "source": "edge-tts",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "audio_path": "production/inputs/voiceover.mp3",
+  "narration": "If you put a square window on a modern jet, it could tear the plane apart mid-flight. Every time an airliner climbs to cruising altitude, the air outside gets dangerously thin. To keep you breathing, the cabin is pumped with pressure\u2014making the entire aluminum fuselage gently expand like a balloon. On every landing, it shrinks back down. Repeat that cycle thousands of times, and the metal starts to feel every ounce of tension. Now watch what happens with a sharp, square cutout. As the metal stretches, the lines of stress can't turn easily\u2014they slam together right at those ninety-degree corners, multiplying the force until tiny cracks begin to form. In the 1950s, early jetliners like the de Havilland Comet had nearly square openings. Under repeated flights, fatigue cracks spread from the sharp corners\u2014leading to devastating failures. Engineers solved it with a curve. Around a rounded window, those stress lines glide smoothly along the edge, spreading the pressure evenly instead of piling it onto one weak point. That's why modern windows are smooth ovals\u2014built to flex, share the load, and survive tens of thousands of flights without ever giving a crack a place to start.",
+  "word_count": 194,
+  "words": [],
+  "sentences": [
+    {
+      "text": "If you put a square window on a modern jet, it could tear the plane apart mid-flight.",
+      "start": 0.1,
+      "end": 4.308,
+      "duration": 4.208
+    },
+    {
+      "text": "Every time an airliner climbs to cruising altitude, the air outside gets dangerously thin.",
+      "start": 4.258,
+      "end": 8.945,
+      "duration": 4.687
+    },
+    {
+      "text": "To keep you breathing, the cabin is pumped with pressure\u2014making the entire aluminum fuselage gently expand like a balloon.",
+      "start": 8.945,
+      "end": 14.827,
+      "duration": 5.882
+    },
+    {
+      "text": "On every landing, it shrinks back down.",
+      "start": 14.827,
+      "end": 17.059,
+      "duration": 2.232
+    },
+    {
+      "text": "Repeat that cycle thousands of times, and the metal starts to feel every ounce of tension.",
+      "start": 17.059,
+      "end": 21.49,
+      "duration": 4.431
+    },
+    {
+      "text": "Now watch what happens with a sharp, square cutout.",
+      "start": 21.49,
+      "end": 24.079,
+      "duration": 2.589
+    },
+    {
+      "text": "As the metal stretches, the lines of stress can't turn easily\u2014they slam together right at those ninety-degree corners, multiplying the force until tiny cracks begin to form.",
+      "start": 24.079,
+      "end": 32.773,
+      "duration": 8.694
+    },
+    {
+      "text": "In the 1950s, early jetliners like the de Havilland Comet had nearly square openings.",
+      "start": 32.773,
+      "end": 37.807,
+      "duration": 5.033
+    },
+    {
+      "text": "Under repeated flights, fatigue cracks spread from the sharp corners\u2014leading to devastating failures.",
+      "start": 37.807,
+      "end": 43.075,
+      "duration": 5.268
+    },
+    {
+      "text": "Engineers solved it with a curve.",
+      "start": 43.075,
+      "end": 44.86,
+      "duration": 1.786
+    },
+    {
+      "text": "Around a rounded window, those stress lines glide smoothly along the edge, spreading the pressure evenly instead of piling it onto one weak point.",
+      "start": 44.86,
+      "end": 52.104,
+      "duration": 7.243
+    },
+    {
+      "text": "That's why modern windows are smooth ovals\u2014built to flex, share the load, and survive tens of thousands of flights without ever giving a crack a place to start.",
+      "start": 52.104,
+      "end": 60.206,
+      "duration": 8.103
+    }
+  ]
+}
