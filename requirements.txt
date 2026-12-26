@@ -1,0 +1,7 @@
+# Core browser rendering, imaging, voiceover, DSP, and local transcription
+playwright>=1.65.0
+pillow>=13.0.0
+edge-tts>=7.4.0
+numpy>=2.0.0
+scipy>=1.14.0
+faster-whisper>=1.2.0
