@@ -1,6 +1,6 @@
 {
   "project_id": "uppinangady-sahasralingeshwara",
-  "stage": "preview_ready",
+  "stage": "final_ready",
   "revision": 1,
   "inputs": {
     "topic": "Bhima and the 1,000 Shivalingas \u2014 Sri Sahasralingeshwara Temple, Uppinangady (Dakshina Kannada)",
@@ -45,8 +45,21 @@
     "sha256": "4b38841a6fc133badd659f991e8bafb13dc3621e05a98736f890b04153d31ee6",
     "project_fingerprint": "d9001e158961b9c9bfe2eb079ff8fa4b1eaeeb8f60c7a1153f7ce48d132a9052"
   },
-  "approval": null,
-  "final": null,
+  "approval": {
+    "sha256": "4b38841a6fc133badd659f991e8bafb13dc3621e05a98736f890b04153d31ee6",
+    "project_fingerprint": "d9001e158961b9c9bfe2eb079ff8fa4b1eaeeb8f60c7a1153f7ce48d132a9052",
+    "evidence": "User replied: Approved",
+    "recorded_at": "2026-12-26T17:04:43.970227+00:00"
+  },
+  "final": {
+    "path": "projects/uppinangady-sahasralingeshwara/production/final/uppinangady_sahasralingeshwara_kannada.mp4",
+    "sha256": "36b0dd75fa589524c56e672231168e86295dac251cb65a05d5c86ea5036c0769",
+    "duration_seconds": 74.109,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "size_bytes": 69233930
+  },
   "qa": "projects/uppinangady-sahasralingeshwara/production/qa/",
   "blockers": [],
   "qa_gates": {
@@ -99,8 +112,11 @@
       ]
     },
     "G4": {
-      "status": "pending",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "final/uppinangady_sahasralingeshwara_kannada.mp4",
+        "qa/qa-report.md"
+      ]
     }
   },
   "approval_inputs": [
