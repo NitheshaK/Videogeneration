@@ -1,0 +1,62 @@
+{
+  "project_id": "uppinangady-sahasralingeshwara",
+  "stage": "awaiting_voiceover",
+  "revision": 1,
+  "inputs": {
+    "topic": "Bhima and the 1,000 Shivalingas — Sri Sahasralingeshwara Temple, Uppinangady (Dakshina Kannada)",
+    "script": "projects/uppinangady-sahasralingeshwara/production/script-draft.md",
+    "voiceover": null,
+    "references": [
+      "https://youtube.com/shorts/JpXuRLF5msk"
+    ],
+    "creative_brief": "Style 11 (Zelva) Kannada narration Short telling the Uppinangady Sri Sahasralingeshwara Temple Sthalapurana (Bhima, Hanuman's tail hair, Purusha Mruga, and the Netravati-Kumaradhara monsoon Sangama)."
+  },
+  "format": {
+    "duration_seconds": null,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "preset",
+    "instructions": "Zelva style (Style 11), Kannada narration",
+    "delegated": [],
+    "profile_id": 11,
+    "profile_path": "styles/11-zelva.md",
+    "overrides": [
+      "Narration language: Kannada"
+    ]
+  },
+  "dependencies": [],
+  "assets_registry": null,
+  "shot_plan": null,
+  "transcript": null,
+  "preview": null,
+  "approval": null,
+  "final": null,
+  "qa": "projects/uppinangady-sahasralingeshwara/production/qa/",
+  "blockers": [],
+  "qa_gates": {
+    "G0": {
+      "status": "pending",
+      "evidence": []
+    },
+    "G1": {
+      "status": "pending",
+      "evidence": []
+    },
+    "G2": {
+      "status": "pending",
+      "evidence": []
+    },
+    "G3": {
+      "status": "pending",
+      "evidence": []
+    },
+    "G4": {
+      "status": "pending",
+      "evidence": []
+    }
+  },
+  "approval_inputs": []
+}
