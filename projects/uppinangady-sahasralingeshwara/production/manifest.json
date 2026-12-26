@@ -1,18 +1,18 @@
 {
   "project_id": "uppinangady-sahasralingeshwara",
-  "stage": "awaiting_voiceover",
+  "stage": "preview_ready",
   "revision": 1,
   "inputs": {
-    "topic": "Bhima and the 1,000 Shivalingas — Sri Sahasralingeshwara Temple, Uppinangady (Dakshina Kannada)",
-    "script": "projects/uppinangady-sahasralingeshwara/production/script-draft.md",
-    "voiceover": null,
+    "topic": "Bhima and the 1,000 Shivalingas \u2014 Sri Sahasralingeshwara Temple, Uppinangady (Dakshina Kannada)",
+    "script": "projects/uppinangady-sahasralingeshwara/production/script.md",
+    "voiceover": "projects/uppinangady-sahasralingeshwara/production/inputs/voiceover.mp3",
     "references": [
       "https://youtube.com/shorts/JpXuRLF5msk"
     ],
     "creative_brief": "Style 11 (Zelva) Kannada narration Short telling the Uppinangady Sri Sahasralingeshwara Temple Sthalapurana (Bhima, Hanuman's tail hair, Purusha Mruga, and the Netravati-Kumaradhara monsoon Sangama)."
   },
   "format": {
-    "duration_seconds": null,
+    "duration_seconds": 74.109,
     "width": 1080,
     "height": 1920,
     "fps": 30
@@ -24,39 +24,95 @@
     "profile_id": 11,
     "profile_path": "styles/11-zelva.md",
     "overrides": [
-      "Narration language: Kannada"
+      "Narration language: Kannada",
+      "Burned-in Kannada captions (Noto Sans Kannada Bold, paint-order: stroke fill)"
     ]
   },
-  "dependencies": [],
-  "assets_registry": null,
-  "shot_plan": null,
-  "transcript": null,
-  "preview": null,
+  "dependencies": [
+    "python3 3.12",
+    "playwright + google-chrome",
+    "ffmpeg 6.1.1 (libx264, aac)",
+    "pillow",
+    "numpy",
+    "scipy",
+    "fonts-noto-core (Noto Sans Kannada)"
+  ],
+  "assets_registry": "projects/uppinangady-sahasralingeshwara/production/assets.json",
+  "shot_plan": "projects/uppinangady-sahasralingeshwara/production/shots.json",
+  "transcript": "projects/uppinangady-sahasralingeshwara/production/transcript.json",
+  "preview": {
+    "path": "/home/antigravity/NitheshaK/Videogeneration/projects/uppinangady-sahasralingeshwara/production/previews/preview_35.6s_45.8s.mp4",
+    "sha256": "4b38841a6fc133badd659f991e8bafb13dc3621e05a98736f890b04153d31ee6",
+    "project_fingerprint": "d9001e158961b9c9bfe2eb079ff8fa4b1eaeeb8f60c7a1153f7ce48d132a9052"
+  },
   "approval": null,
   "final": null,
   "qa": "projects/uppinangady-sahasralingeshwara/production/qa/",
   "blockers": [],
   "qa_gates": {
     "G0": {
-      "status": "pending",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "inputs/voiceover.mp3",
+        "script.md",
+        "transcript.json",
+        "shots.json",
+        "assets.json",
+        "qa/asset_sprites_check.png"
+      ]
     },
     "G1": {
-      "status": "pending",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "qa/g1_s01_rear_forest.png",
+        "qa/g1_s02_closeup_hair.png",
+        "qa/g1_s03_mahendragiri.png",
+        "qa/g1_s04_hanuman.png",
+        "qa/g1_s05_purusha.png",
+        "qa/g1_s06_chase.png",
+        "qa/g1_s06_linga.png",
+        "qa/g1_s06_worship.png",
+        "qa/g1_s07_1000lingas.png",
+        "qa/g1_s08_sangama.png",
+        "qa/g1_s08_underwater.png"
+      ]
     },
     "G2": {
-      "status": "pending",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "qa/g2_rear_s01_start.png",
+        "qa/g2_rear_s01_mid.png",
+        "qa/g2_rear_s01_end.png",
+        "qa/g2_closeup_s02_face.png",
+        "qa/g2_closeup_s02_hair.png",
+        "qa/g2_motion_s06_chase1.png",
+        "qa/g2_motion_s06_hairdrop.png",
+        "qa/g2_motion_s06_linga.png",
+        "qa/g2_motion_s06_worship.png"
+      ]
     },
     "G3": {
-      "status": "pending",
-      "evidence": []
+      "status": "PASS",
+      "evidence": [
+        "previews/preview_35.6s_45.8s.mp4",
+        "qa/qa-report.md"
+      ]
     },
     "G4": {
       "status": "pending",
       "evidence": []
     }
   },
-  "approval_inputs": []
+  "approval_inputs": [
+    "script.md",
+    "inputs/voiceover.mp3",
+    "transcript.json",
+    "shots.json",
+    "assets.json",
+    "source/index.html",
+    "source/scene.js",
+    "source/extract_sprites.py",
+    "source/generate_audio_mix.py",
+    "source/render.py"
+  ]
 }

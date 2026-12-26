@@ -7,3 +7,7 @@ production/final/*.mp4
 production/inputs/*.mp3
 __pycache__/
 *.pyc
+projects/*/production/source/node_modules/
+projects/*/production/source/*.wav
+projects/*/production/previews/frames_*/
+projects/*/production/final/frames_*/

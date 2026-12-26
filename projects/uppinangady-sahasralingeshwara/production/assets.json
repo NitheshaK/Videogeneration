@@ -1,0 +1,127 @@
+{
+  "project_id": "uppinangady-sahasralingeshwara",
+  "style_profile": "Style 11 — Zelva (hand-drawn 2D graphic novel cel-ink in 2.5D spatial staging)",
+  "assets": [
+    {
+      "id": "vo_kannada",
+      "type": "audio",
+      "path": "inputs/voiceover.mp3",
+      "origin": "user_supplied_zip",
+      "original_filename": "ElevenLabs_2026-12-26T20_40_46_Srinatha - Kannada Factual Documentary_eleven_v4.mp3",
+      "sha256": "72823de06eb84c4657f1223ac079a66dd9317eb9534c24da4fa835ac68cd25e4",
+      "license": "user_supplied"
+    },
+    {
+      "id": "bhima_closeup_hero",
+      "type": "hero_image",
+      "raw_path": "source/assets/raw/bhima_closeup_hero.jpg",
+      "processed_path": "source/assets/bg/bhima_closeup_hero.png",
+      "tool": "generate_image",
+      "license": "original_generated",
+      "identity_anchor": true,
+      "notes": "Dramatic close-up anchor of Bhima (angular face, brass headband/armlets, crimson-gold angavastra, raised glowing palm, shadowed mace)."
+    },
+    {
+      "id": "bhima_rear_run",
+      "type": "character_sprite",
+      "raw_path": "source/assets/raw/bhima_rear_run.jpg",
+      "processed_path": "source/assets/sprites/bhima_rear_run.png",
+      "tool": "generate_image",
+      "identity_ref": "bhima_closeup_hero",
+      "license": "original_generated",
+      "notes": "Strict 100% rear-view running pose for mandatory Zelva rear-tracking shot S01."
+    },
+    {
+      "id": "bhima_profile_stride",
+      "type": "character_sprite",
+      "raw_path": "source/assets/raw/bhima_profile_stride.jpg",
+      "processed_path": "source/assets/sprites/bhima_profile_stride.png",
+      "tool": "generate_image",
+      "identity_ref": "bhima_closeup_hero",
+      "license": "original_generated",
+      "notes": "Three-quarter right-facing sprinting/striding pose for S03, S04, S06, and S07."
+    },
+    {
+      "id": "hanuman_blessing",
+      "type": "character_sprite",
+      "raw_path": "source/assets/raw/hanuman_blessing.jpg",
+      "processed_path": "source/assets/sprites/hanuman_blessing.png",
+      "tool": "generate_image",
+      "license": "original_generated",
+      "notes": "Elder Lord Hanuman seated in blessing, offering sacred tail hair strands in S04."
+    },
+    {
+      "id": "purusha_mruga_hero",
+      "type": "character_sprite",
+      "raw_path": "source/assets/raw/purusha_mruga_hero.jpg",
+      "processed_path": "source/assets/sprites/purusha_mruga_hero.png",
+      "tool": "generate_image",
+      "identity_anchor": true,
+      "license": "original_generated",
+      "notes": "Mythical Purusha Mruga pouncing pose with vibhuti, Rudraksha garlands, and golden-maned lion body."
+    },
+    {
+      "id": "purusha_mruga_worship",
+      "type": "character_sprite",
+      "raw_path": "source/assets/raw/purusha_mruga_worship.jpg",
+      "processed_path": "source/assets/sprites/purusha_mruga_worship.png",
+      "tool": "generate_image",
+      "identity_ref": "purusha_mruga_hero",
+      "license": "original_generated",
+      "notes": "Devout kneeling namaskara pose locked to purusha_mruga_hero identity for S06 and S07."
+    },
+    {
+      "id": "bg_ghats_forest",
+      "type": "background",
+      "raw_path": "source/assets/raw/bg_ghats_forest.jpg",
+      "processed_path": "source/assets/bg/bg_ghats_forest.png",
+      "tool": "generate_image",
+      "license": "original_generated",
+      "notes": "Overscanned 1280x2276 misty Western Ghats jungle trail for S01 and S06."
+    },
+    {
+      "id": "bg_hanuman_glade",
+      "type": "background",
+      "raw_path": "source/assets/raw/bg_hanuman_glade.jpg",
+      "processed_path": "source/assets/bg/bg_hanuman_glade.png",
+      "tool": "generate_image",
+      "license": "original_generated",
+      "notes": "Overscanned 1280x2276 golden-hour sacred banyan clearing for S04."
+    },
+    {
+      "id": "bg_mountain_ridge",
+      "type": "background",
+      "raw_path": "source/assets/raw/bg_mountain_ridge.jpg",
+      "processed_path": "source/assets/bg/bg_mountain_ridge.png",
+      "tool": "generate_image",
+      "license": "original_generated",
+      "notes": "Overscanned 1280x2276 moody Mahendragiri cliff ledge for S03 and S05."
+    },
+    {
+      "id": "bg_uppinangady_river",
+      "type": "background",
+      "raw_path": "source/assets/raw/bg_uppinangady_river.jpg",
+      "processed_path": "source/assets/bg/bg_uppinangady_river.png",
+      "tool": "generate_image",
+      "license": "original_generated",
+      "notes": "Overscanned 1280x2276 dusk sandy riverbend of Netravati and Kumaradhara for S07."
+    },
+    {
+      "id": "bg_temple_sangama",
+      "type": "background",
+      "raw_path": "source/assets/raw/bg_temple_sangama.jpg",
+      "processed_path": "source/assets/bg/bg_temple_sangama.png",
+      "tool": "generate_image",
+      "license": "original_generated",
+      "notes": "Overscanned 1280x2276 coastal Karnataka Tuluva Sri Sahasralingeshwara Temple at monsoon Sangama for S08."
+    },
+    {
+      "id": "font_noto_sans_kannada",
+      "type": "font",
+      "path": "/usr/share/fonts/truetype/noto/NotoSansKannada-Bold.ttf",
+      "source": "Ubuntu apt fonts-noto-core",
+      "license": "OFL-1.1",
+      "notes": "Installed locally for crisp Kannada caption rendering with ottaksharas."
+    }
+  ]
+}

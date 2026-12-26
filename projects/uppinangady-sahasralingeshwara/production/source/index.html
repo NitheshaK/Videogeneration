@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>Uppinangady Sahasralingeshwara — Style 11 (Zelva)</title>
+  <link rel="icon" href="data:," />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #0d151b;
+      font-family: "Noto Sans Kannada", "Noto Serif Kannada", sans-serif;
+    }
+    #stage {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      display: block;
+    }
+    #location-wrap {
+      position: absolute;
+      top: 120px;
+      left: 56px;
+      right: 56px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    #location-badge {
+      padding: 16px 32px;
+      background: rgba(16, 22, 27, 0.84);
+      border: 3px solid #f6c93b;
+      border-radius: 14px;
+      box-shadow: 0 8px 0 #0a0806, 0 14px 30px rgba(0, 0, 0, 0.6);
+      color: #f6c93b;
+      font-family: "Noto Sans Kannada", sans-serif;
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 1.3;
+      letter-spacing: 0.4px;
+      text-align: center;
+      text-shadow: 0 3px 0 #0a0806;
+    }
+    #caption-wrap {
+      position: absolute;
+      left: 64px;
+      right: 64px;
+      bottom: 290px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      pointer-events: none;
+      text-align: center;
+      min-height: 170px;
+    }
+    #caption-text {
+      display: inline-block;
+      font-family: "Noto Sans Kannada", sans-serif;
+      font-weight: 700;
+      font-size: 60px;
+      line-height: 1.32;
+      color: #f6c93b;
+      -webkit-text-stroke: 14px #14100d;
+      paint-order: stroke fill;
+      text-shadow:
+        0 6px 0 #0a0806,
+        0 12px 26px rgba(0, 0, 0, 0.72);
+      transform-origin: center center;
+      word-break: keep-all;
+      max-width: 940px;
+    }
+    .grain-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      box-shadow: inset 0 0 180px rgba(8, 12, 16, 0.58);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="stage" width="1080" height="1920"></canvas>
+  <div class="grain-overlay"></div>
+  <div id="location-wrap">
+    <div id="location-badge">ಉಪ್ಪಿನಂಗಡಿ • ಶ್ರೀ ಸಹಸ್ರಲಿಂಗೇಶ್ವರ ಕ್ಷೇತ್ರ</div>
+  </div>
+  <div id="caption-wrap">
+    <div id="caption-text"></div>
+  </div>
+  <script src="./scene.js"></script>
+</body>
+</html>
