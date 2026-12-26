@@ -1,0 +1,87 @@
+{
+  "project_id": "mangalore-huli-vesha",
+  "style_profile_id": 10,
+  "style_profile_path": "styles/10-cinematic-3d-cartoon.md",
+  "total_duration_seconds": 60.2,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "preview_window": {
+    "start_seconds": 37.0,
+    "end_seconds": 47.0,
+    "duration_seconds": 10.0,
+    "reason": "Showcases peak Style 10 character acting, painted PBR tiger stripes, blinking expressive eyes, wagging tail, bouncy squash-and-stretch dance, synchronized thase drum shockwave rings, pigment pots, swaying marigold garlands, and warm Mangalore festival lighting."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start_seconds": 0.0,
+      "end_seconds": 4.57,
+      "narration": "Every autumn, the streets of Mangalore come alive with the roar of the tiger.",
+      "narrative_purpose": "Dramatic cinematic reveal of our festive Mangalore night street and stylized tiger hero roaring proudly.",
+      "scene_id": "festival_courtyard",
+      "camera": "Low-angle hero reveal pushing in toward the expressive tiger mascot under glowing lanterns.",
+      "overlays": ["MANGALORE", "HULI VESHA"]
+    },
+    {
+      "id": "S02",
+      "start_seconds": 4.57,
+      "end_seconds": 14.13,
+      "narration": "It's called Huli Vesha—or Pili Vesha in Tulu—a dazzling folk dance unique to coastal Karnataka, where vibrant golden stripes and pounding drums take over the night.",
+      "narrative_purpose": "Introduce Huli Vesha / Pili Vesha with energetic drum-synced dance acting and full Mangalore roof/palm staging.",
+      "scene_id": "festival_courtyard",
+      "camera": "Smooth wide-to-medium orbit showcasing painted roofs, swaying palms, drums, and dancing tiger.",
+      "overlays": ["PILI VESHA (TULU)", "COASTAL KARNATAKA"]
+    },
+    {
+      "id": "S03",
+      "start_seconds": 14.13,
+      "end_seconds": 24.16,
+      "narration": "Performed during Navaratri and Mangalore Dasara, the dance honors Goddess Durga, whose sacred vehicle is the tiger—a symbol of courage, strength, and protection against evil.",
+      "narrative_purpose": "Warm reverent golden backlight halo behind the tiger in front of glowing brass temple diyas.",
+      "scene_id": "temple_glow",
+      "camera": "Slow heroic upward tilt framing the glowing golden aura behind the proud tiger.",
+      "overlays": ["NAVARATRI • DASARA", "COURAGE & PROTECTION"]
+    },
+    {
+      "id": "S04",
+      "start_seconds": 24.16,
+      "end_seconds": 36.99,
+      "narration": "According to local lore, it began as a heartfelt vow. Villagers prayed for safety from wild tigers—and legend tells of a grateful mother dressing her child like a tiger to dance in thanks to Goddess Mangaladevi.",
+      "narrative_purpose": "Intimate warm diya-lit storytelling mood honoring the heartfelt vow and Mangaladevi legend.",
+      "scene_id": "temple_glow",
+      "camera": "Gentle intimate dolly-in toward the blinking expressive eyes and warm flickering diyas.",
+      "overlays": ["HEARTFELT VOW", "MANGALADEVI LEGEND"]
+    },
+    {
+      "id": "S05",
+      "start_seconds": 36.99,
+      "end_seconds": 47.59,
+      "narration": "Behind every performance are hours of fiery yellow, orange, black, and white paint—topped with bold painted masks and accompanied by the thunderous rhythm of traditional thase drums.",
+      "narrative_purpose": "Highlight the vivid 4-color body paint artistry, painted mask craft, and booming thase drums (PREVIEW: 37.0–47.0s).",
+      "scene_id": "artistry_drums",
+      "camera": "Dynamic macro arc past floating pigment pots into the bouncing thase drums and painted tiger mascot.",
+      "overlays": ["PAINT & MASK ART", "THASE DRUMS"]
+    },
+    {
+      "id": "S06",
+      "start_seconds": 47.59,
+      "end_seconds": 55.95,
+      "narration": "For generations, troupes have danced through temple courtyards and busy streets, keeping Tulu Nadu's bold spirit alive for everyone watching.",
+      "narrative_purpose": "Joyful festive celebration with falling marigold petals, rising embers, and wide street lantern vista.",
+      "scene_id": "festival_courtyard",
+      "camera": "Celebratory pull-back revealing the vibrant glowing courtyard and dancing tiger.",
+      "overlays": ["GENERATIONS OF PRIDE", "TULU NADU"]
+    },
+    {
+      "id": "S07",
+      "start_seconds": 55.95,
+      "end_seconds": 60.20,
+      "narration": "Because in Mangalore, the tiger isn't just feared—it's celebrated.",
+      "narrative_purpose": "Final heartwarming hero pose with a joyful wink/bounce, glowing lanterns, and floating golden petals.",
+      "scene_id": "festival_courtyard",
+      "camera": "Warm heroic lock-off with subtle float as lanterns glow softly.",
+      "overlays": ["MANGALORE PRIDE", "CELEBRATED FOREVER"]
+    }
+  ]
+}

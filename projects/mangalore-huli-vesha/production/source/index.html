@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mangalore Huli Vesha — Style 10</title>
+  <link rel="icon" href="data:," />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #140b24;
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: #fff8eb;
+    }
+    #webgl {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      display: block;
+    }
+    #hud {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      padding: 86px 56px 136px 56px;
+    }
+    .top-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 34px;
+      border-radius: 999px;
+      background: rgba(28, 12, 34, 0.72);
+      border: 2px solid rgba(255, 196, 84, 0.72);
+      backdrop-filter: blur(10px);
+      font-size: 29px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #ffe8a3;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
+      white-space: nowrap;
+    }
+    .badge .gem {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #ff9f1c;
+      box-shadow: 0 0 18px #ff9f1c;
+    }
+    .sub-pill {
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: #fff6e0;
+      background: rgba(22, 10, 28, 0.68);
+      padding: 8px 24px;
+      border-radius: 999px;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+      white-space: nowrap;
+    }
+    .caption-card {
+      max-width: 900px;
+      padding: 20px 34px;
+      border-radius: 26px;
+      background: rgba(20, 9, 28, 0.74);
+      border: 1.5px solid rgba(255, 196, 84, 0.35);
+      text-align: center;
+      font-size: 32px;
+      line-height: 1.32;
+      font-weight: 700;
+      color: #fff8ea;
+      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.75);
+      box-shadow: 0 16px 42px rgba(0, 0, 0, 0.42);
+    }
+    .caption-accent { color: #ffbe4f; }
+  </style>
+</head>
+<body>
+  <canvas id="webgl" width="1080" height="1920"></canvas>
+  <div id="hud">
+    <div class="top-wrap">
+      <div class="badge"><span class="gem"></span><span id="hud-title">HULI VESHA</span></div>
+      <div id="hud-sub" class="sub-pill">MANGALORE • COASTAL KARNATAKA</div>
+    </div>
+    <div id="caption" class="caption-card"></div>
+  </div>
+  <script type="module" src="./scene.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "source": "edge-tts",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+25%",
+  "audio_path": "projects/mangalore-huli-vesha/production/inputs/voiceover.mp3",
+  "narration": "Every autumn, the streets of Mangalore come alive with the roar of the tiger. It's called Huli Vesha\u2014or Pili Vesha in Tulu\u2014a dazzling folk dance unique to coastal Karnataka, where vibrant golden stripes and pounding drums take over the night. Performed during Navaratri and Mangalore Dasara, the dance honors Goddess Durga, whose sacred vehicle is the tiger\u2014a symbol of courage, strength, and protection against evil. According to local lore, it began as a heartfelt vow. Villagers prayed for safety from wild tigers\u2014and legend tells of a grateful mother dressing her child like a tiger to dance in thanks to Goddess Mangaladevi. Behind every performance are hours of fiery yellow, orange, black, and white paint\u2014topped with bold painted masks and accompanied by the thunderous rhythm of traditional thase drums. For generations, troupes have danced through temple courtyards and busy streets, keeping Tulu Nadu's bold spirit alive for everyone watching. Because in Mangalore, the tiger isn't just feared\u2014it's celebrated.",
+  "word_count": 157,
+  "sentences": [
+    {
+      "text": "Every autumn, the streets of Mangalore come alive with the roar of the tiger.",
+      "start": 0.1,
+      "end": 4.57,
+      "duration": 4.47
+    },
+    {
+      "text": "It's called Huli Vesha\u2014or Pili Vesha in Tulu\u2014a dazzling folk dance unique to coastal Karnataka, where vibrant golden stripes and pounding drums take over the night.",
+      "start": 4.52,
+      "end": 14.13,
+      "duration": 9.61
+    },
+    {
+      "text": "Performed during Navaratri and Mangalore Dasara, the dance honors Goddess Durga, whose sacred vehicle is the tiger\u2014a symbol of courage, strength, and protection against evil.",
+      "start": 14.13,
+      "end": 24.16,
+      "duration": 10.03
+    },
+    {
+      "text": "According to local lore, it began as a heartfelt vow.",
+      "start": 24.16,
+      "end": 27.8,
+      "duration": 3.64
+    },
+    {
+      "text": "Villagers prayed for safety from wild tigers\u2014and legend tells of a grateful mother dressing her child like a tiger to dance in thanks to Goddess Mangaladevi.",
+      "start": 27.8,
+      "end": 36.99,
+      "duration": 9.19
+    },
+    {
+      "text": "Behind every performance are hours of fiery yellow, orange, black, and white paint\u2014topped with bold painted masks and accompanied by the thunderous rhythm of traditional thase drums.",
+      "start": 36.99,
+      "end": 47.59,
+      "duration": 10.6
+    },
+    {
+      "text": "For generations, troupes have danced through temple courtyards and busy streets, keeping Tulu Nadu's bold spirit alive for everyone watching.",
+      "start": 47.59,
+      "end": 55.95,
+      "duration": 8.36
+    },
+    {
+      "text": "Because in Mangalore, the tiger isn't just feared\u2014it's celebrated.",
+      "start": 55.95,
+      "end": 60.16,
+      "duration": 4.21
+    }
+  ]
+}

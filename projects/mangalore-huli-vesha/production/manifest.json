@@ -1,0 +1,107 @@
+{
+  "project_id": "mangalore-huli-vesha",
+  "stage": "preview_ready",
+  "revision": 1,
+  "inputs": {
+    "topic": "The Story Behind Mangalore's Huli Vesha (Tiger Dance)",
+    "script": "projects/mangalore-huli-vesha/production/script.md",
+    "voiceover": "projects/mangalore-huli-vesha/production/inputs/voiceover.mp3",
+    "references": [],
+    "creative_brief": "Style 10 (Cinematic 3D Cartoon) expressive stylized 3D narrative showcasing Mangalore's Huli Vesha heritage, 60s target, 9:16 vertical."
+  },
+  "format": {
+    "duration_seconds": 60.216,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "preset",
+    "instructions": null,
+    "delegated": [
+      "lighting",
+      "camera_blocking",
+      "color_grading",
+      "transitions",
+      "sfx_cues"
+    ],
+    "profile_id": 10,
+    "profile_path": "styles/10-cinematic-3d-cartoon.md",
+    "overrides": [
+      "Stylized expressive tiger mascot/mask hero and rich festive Mangalore temple/street sets (no primitive human models)"
+    ]
+  },
+  "dependencies": [
+    "python3 3.12.16",
+    "node v22.23.5",
+    "ffmpeg 6.1.1-3ubuntu5",
+    "ffprobe 6.1.1-3ubuntu5",
+    "google-chrome",
+    "playwright (python + cli)",
+    "PIL",
+    "edge-tts",
+    "three (shared local npm)"
+  ],
+  "assets_registry": "projects/mangalore-huli-vesha/production/assets.json",
+  "shot_plan": "projects/mangalore-huli-vesha/production/shots.json",
+  "transcript": "projects/mangalore-huli-vesha/production/transcript.json",
+  "preview": {
+    "path": "projects/mangalore-huli-vesha/production/previews/preview_37s_47s.mp4",
+    "start_seconds": 37.0,
+    "end_seconds": 47.0,
+    "duration_seconds": 10.0,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "media_check_passed": true
+  },
+  "approval": null,
+  "final": null,
+  "qa": "projects/mangalore-huli-vesha/production/qa/",
+  "blockers": [],
+  "qa_gates": {
+    "G0": {
+      "status": "PASS",
+      "evidence": [
+        "projects/mangalore-huli-vesha/production/transcript.json",
+        "projects/mangalore-huli-vesha/production/shots.json",
+        "projects/mangalore-huli-vesha/production/assets.json"
+      ]
+    },
+    "G1": {
+      "status": "PASS",
+      "evidence": [
+        "projects/mangalore-huli-vesha/production/qa/g1_s01_roar.png",
+        "projects/mangalore-huli-vesha/production/qa/g1_s03_navaratri.png",
+        "projects/mangalore-huli-vesha/production/qa/g1_s07_finale.png"
+      ]
+    },
+    "G2": {
+      "status": "PASS",
+      "evidence": [
+        "projects/mangalore-huli-vesha/production/qa/g2_s05_paint.png",
+        "projects/mangalore-huli-vesha/production/qa/g2_s05_drums.png"
+      ]
+    },
+    "G3": {
+      "status": "PASS",
+      "evidence": [
+        "projects/mangalore-huli-vesha/production/previews/preview_37s_47s.mp4"
+      ]
+    },
+    "G4": {
+      "status": "pending",
+      "evidence": []
+    }
+  },
+  "approval_inputs": [
+    "script.md",
+    "inputs/voiceover.mp3",
+    "shots.json",
+    "assets.json",
+    "source/index.html",
+    "source/scene.js",
+    "source/generate_audio_mix.py",
+    "source/render.py"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "project_id": "mangalore-huli-vesha",
+  "assets": [
+    {
+      "id": "voiceover_final",
+      "type": "audio",
+      "path": "projects/mangalore-huli-vesha/production/inputs/voiceover.mp3",
+      "source": "edge-tts (en-IN-PrabhatNeural, rate +25%)",
+      "license": "Generated for this project via Microsoft Edge TTS endpoint",
+      "duration_seconds": 60.216,
+      "verified": true
+    },
+    {
+      "id": "three_runtime",
+      "type": "library",
+      "path": "projects/mangalore-huli-vesha/production/source/node_modules/three",
+      "source": "npm package three (shared local install)",
+      "license": "MIT",
+      "verified": true
+    },
+    {
+      "id": "tiger_mascot_rig",
+      "type": "procedural_3d",
+      "path": "projects/mangalore-huli-vesha/production/source/scene.js",
+      "source": "Original stylized 3D Huli Vesha tiger character with painted stripe canvas PBR texture, articulated head/ears/eyebrows/eyelids/jaw/arms/tail and squash-and-stretch acting",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "mangalore_festival_set",
+      "type": "procedural_3d",
+      "path": "projects/mangalore-huli-vesha/production/source/scene.js",
+      "source": "Carved temple courtyard stage, Mangalore-tiled roofs, swaying coconut palms, brass diyas, marigold garlands, and glowing festival lanterns",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "thase_drums_and_pigments",
+      "type": "procedural_3d",
+      "path": "projects/mangalore-huli-vesha/production/source/scene.js",
+      "source": "Traditional painted thase drums with sonic pulse rings and yellow/orange/black/white pigment pots",
+      "license": "Original project work",
+      "verified": true
+    },
+    {
+      "id": "procedural_thase_audio",
+      "type": "audio_procedural",
+      "path": "projects/mangalore-huli-vesha/production/source/generate_audio_mix.py",
+      "source": "Original synthesized festive thase drum rhythm, brass bell chimes, and warm tanpura-inspired ambient pad",
+      "license": "Original project work",
+      "verified": false
+    }
+  ]
+}
