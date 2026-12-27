@@ -136,7 +136,8 @@
     "thumbnails": {
       "shorts_9x16": "projects/uppinangady-sahasralingeshwara/production/packaging/thumbnail_shorts_9x16.png",
       "youtube_16x9": "projects/uppinangady-sahasralingeshwara/production/packaging/thumbnail_youtube_16x9.png",
-      "clean_base": "projects/uppinangady-sahasralingeshwara/production/packaging/thumbnail_cover_clean.png"
+      "clean_base": "projects/uppinangady-sahasralingeshwara/production/packaging/thumbnail_cover_clean.png",
+      "aerial_temple_photo": "projects/uppinangady-sahasralingeshwara/production/packaging/uppinangady_temple_aerial_real.jpg"
     }
   }
 }

@@ -8,18 +8,23 @@
 
 | Asset | Dimensions | Purpose |
 | --- | --- | --- |
-| `thumbnail_shorts_9x16.png` | `1080×1920` | **Primary vertical cover** for YouTube Shorts & Instagram Reels (headroom tuned inside Instagram 4:5 grid crop; clean lower margin for Shorts UI) |
-| `thumbnail_youtube_16x9.png` | `1280×720` | **Widescreen cover** for YouTube home feed / community posts / link previews |
+| `thumbnail_shorts_9x16.png` | `1080×1920` | **Primary vertical cover** for YouTube Shorts & Instagram Reels — real overhead aerial temple view on top, exact Kannada top badge & title across center seam, Style 11 Zelva heroes below (top badge inside Instagram 4:5 grid crop) |
+| `thumbnail_youtube_16x9.png` | `1280×720` | **Widescreen cover** for YouTube home feed / community posts / link previews — Kannada headline + real aerial inset card on left, Zelva hero art on right |
+| `uppinangady_temple_aerial_real.jpg` | `1280×1280` | **Real overhead aerial/satellite view** of Sri Sahasralingeshwara Temple courtyard (`12.838734°N, 75.244405°E`) at the Y-shaped Netravati–Kumaradhara *Sangama* (Esri World Imagery, gently sharpened; swap in your own drone photo anytime) |
 | `thumbnail_cover_clean.png` | `1080×1920` | **Text-free master illustration** for alternate language titles or future A/B thumbnail tests |
 
 ---
 
 ## 2. Three Thumbnail Concepts
 
-### Concept 1 — *The Hair That Stopped a Beast* *(Selected & Rendered)*
-- **Files:** `thumbnail_shorts_9x16.png`, `thumbnail_youtube_16x9.png`, `thumbnail_cover_clean.png`
-- **Visual composition:** Identity-locked close-up of Bhima on the right holding his cupped palm radiating Hanuman's golden tail-hair strands; glowing dark-stone Shivalinga with *vibhuti* erupting below-left on the mossy trail; fierce lion-bodied Purusha Mruga emerging from dark teal storm mist in the midground. Upper canopy kept dark and unobstructed for high-contrast Kannada headline typography (`ಉಪ್ಪಿನಂಗಡಿ • 1,000 ಶಿವಲಿಂಗಗಳ ರಹಸ್ಯ` / `ಭೀಮನನ್ನು ಕಾಪಾಡಿದ್ದು` / `ಒಂದು ಹಿಡಿ ಕೂದಲು!`).
-- **Emotional hook:** Immediate curiosity gap — why is the strongest warrior of the Mahabharata relying on a handful of hair instead of his mace?
+### Concept 1 — *Real Temple Aerial + 1,000 Shivalingas Legend* *(Selected & Rendered)*
+- **Files:** `thumbnail_shorts_9x16.png`, `thumbnail_youtube_16x9.png`, `uppinangady_temple_aerial_real.jpg`, `thumbnail_cover_clean.png`
+- **Selected Text (verbatim):**
+  - **Top badge:** `ಸಹಸ್ರಲಿಂಗೇಶ್ವರ ಉಪ್ಪಿನಂಗಡಿ`
+  - **Main title:** `ಉಪ್ಪಿನಂಗಡಿಯಲ್ಲಿ 1,000 ಶಿವಲಿಂಗಗಳು ಹುಟ್ಟಿದ ರೋಚಕ ಕಥೆ!`
+- **Visual composition:** Combines authentic geography with graphic-novel drama — the **real overhead view** of Sri Sahasralingeshwara Temple's terracotta inner sanctum courtyard (`12.838734°N, 75.244405°E`, highlighted with a golden beacon ring) perched at the Y-shaped confluence of the Netravati and Kumaradhara rivers, transitioning seamlessly into our identity-locked Style 11 Zelva artwork (Bhima holding glowing tail-hair strands, erupting Shivalinga, and Purusha Mruga emerging from dark teal storm mist).
+- **Attribution note:** Aerial base imagery sourced from Esri World Imagery (zoom 18). If you capture or obtain your own drone photo, replace `uppinangady_temple_aerial_real.jpg` (or upload it directly) and re-run the thumbnail compositor.
+- **Emotional hook:** Instant real-world proof + mythological intrigue — viewers immediately recognize the actual Uppinangady *Sangama* temple complex and want to hear how the 1,000 Shivalingas originated.
 
 ### Concept 2 — *1,000 Shivalingas on the Sandbank* *(Alternate A/B Idea)*
 - **Source beat:** Shot `S07` (`54.8s` — `qa/g1_s07_1000lingas.png`)
