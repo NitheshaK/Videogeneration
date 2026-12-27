@@ -130,5 +130,13 @@
     "source/extract_sprites.py",
     "source/generate_audio_mix.py",
     "source/render.py"
-  ]
+  ],
+  "packaging": {
+    "guide": "projects/uppinangady-sahasralingeshwara/production/packaging/publishing-package.md",
+    "thumbnails": {
+      "shorts_9x16": "projects/uppinangady-sahasralingeshwara/production/packaging/thumbnail_shorts_9x16.png",
+      "youtube_16x9": "projects/uppinangady-sahasralingeshwara/production/packaging/thumbnail_youtube_16x9.png",
+      "clean_base": "projects/uppinangady-sahasralingeshwara/production/packaging/thumbnail_cover_clean.png"
+    }
+  }
 }
