@@ -11,3 +11,5 @@ projects/*/production/source/node_modules/
 projects/*/production/source/*.wav
 projects/*/production/previews/frames_*/
 projects/*/production/final/frames_*/
+projects/*/production/qa/full_frames/
+projects/*/production/qa/preview_frames/

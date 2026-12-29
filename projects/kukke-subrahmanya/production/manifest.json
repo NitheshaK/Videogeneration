@@ -1,0 +1,119 @@
+{
+  "project_id": "kukke-subrahmanya",
+  "stage": "approved",
+  "revision": 1,
+  "inputs": {
+    "topic": "Kukke Sri Subrahmanya Temple \u2014 Vasuki, Garuda, Kumaradhara & Adi Subrahmanya Valmika",
+    "script": "planning/transcript.json",
+    "voiceover": "inputs/voiceover.mp3",
+    "references": [
+      "source/assets/bg/bg_temple_dusk.jpg",
+      "source/assets/bg/bg_vasuki_garuda_combo.jpg",
+      "source/assets/bg/bg_biladwara_abhaya.jpg"
+    ],
+    "creative_brief": "Semi-Realistic 2D Anime (Indian Epic / Painterly Cel) rendered with Option 2 Upgraded Local 2.5D Mesh-Rigged WebGL + Three.js engine. Smooth articulated wing-flapping Garuda, undulating S-wave spine Vasuki, flowing cloth & water shaders, volumetric mist, monsoon rain, synced Kannada captions."
+  },
+  "format": {
+    "duration_seconds": 76.199,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "mode": "custom",
+    "instructions": "Semi-Realistic 2D Anime (Indian Epic / Painterly Cel) with Three.js WebGL 2.5D mesh deformation shaders",
+    "delegated": [
+      "particle atmosphere",
+      "camera parallax curves",
+      "caption styling"
+    ],
+    "profile_id": "custom-indian-epic-2d-anime-webgl",
+    "profile_path": "planning/shot-plan.json",
+    "overrides": [
+      "Option 2 Three.js WebGL 2.5D mesh rigging",
+      "Kannada Noto Sans captions"
+    ]
+  },
+  "dependencies": [
+    "python3 3.12.16",
+    "node v22.23.5",
+    "ffmpeg 6.1.1",
+    "playwright + headless chromium (SwiftShader Vulkan WebGL 2.0)",
+    "Three.js r158 local vendor bundle (source/vendor/three.min.js)",
+    "pillow, numpy, scipy",
+    "fonts-noto-core (Noto Sans Kannada)"
+  ],
+  "assets_registry": "source/assets/",
+  "shot_plan": "planning/shot-plan.json",
+  "transcript": "planning/transcript.json",
+  "preview": {
+    "path": "/home/antigravity/NitheshaK/Videogeneration/projects/kukke-subrahmanya/production/previews/preview_16.10s_26.50s.mp4",
+    "sha256": "bee43c71961dde8daa343ff80212f3be8fad11c12e246c7322b1003ad3f01253",
+    "project_fingerprint": "ae4401c22cdb8410a5cb4468724d570ccd2dec766c806a51778392d9b49b38a0"
+  },
+  "approval": {
+    "sha256": "bee43c71961dde8daa343ff80212f3be8fad11c12e246c7322b1003ad3f01253",
+    "project_fingerprint": "ae4401c22cdb8410a5cb4468724d570ccd2dec766c806a51778392d9b49b38a0",
+    "evidence": "User explicitly replied 'Approved' in chat",
+    "recorded_at": "2026-12-29T07:29:47.574246+00:00"
+  },
+  "final": {
+    "path": "final/kukke_subrahmanya_kannada.mp4",
+    "duration_seconds": 76.2,
+    "frames": 2286,
+    "size_mib": 54.79,
+    "sha256": "3c7d6453ff7a046ff5820b82c6d125833aa065d42e6a2d45398cb40161898402",
+    "status": "verified"
+  },
+  "qa": "qa/qa-report.md",
+  "blockers": [],
+  "qa_gates": {
+    "G0": {
+      "status": "PASS",
+      "evidence": [
+        "inputs/voiceover.mp3",
+        "planning/transcript.json",
+        "planning/shot-plan.json"
+      ]
+    },
+    "G1": {
+      "status": "PASS",
+      "evidence": [
+        "qa/proof_frames/proof_01.50s.png",
+        "qa/proof_frames/proof_11.50s.png",
+        "qa/proof_frames/proof_27.50s.png",
+        "qa/proof_frames/proof_44.50s.png",
+        "qa/proof_frames/proof_71.50s.png"
+      ]
+    },
+    "G2": {
+      "status": "PASS",
+      "evidence": [
+        "qa/proof_frames/proof_17.50s.png",
+        "qa/proof_frames/proof_20.00s.png",
+        "qa/proof_frames/proof_22.80s.png"
+      ]
+    },
+    "G3": {
+      "status": "PASS",
+      "evidence": [
+        "previews/preview_16.10s_26.50s.mp4"
+      ]
+    },
+    "G4": {
+      "status": "PASS",
+      "evidence": [
+        "final/kukke_subrahmanya_kannada.mp4",
+        "qa/qa-report.md"
+      ]
+    }
+  },
+  "approval_inputs": [
+    "inputs/voiceover.mp3",
+    "planning/transcript.json",
+    "planning/shot-plan.json",
+    "source/index.html",
+    "source/scene.js",
+    "source/generate_audio_mix.py"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "project_id": "kukke-subrahmanya",
+  "engine": "Three.js WebGL 2.0 (2.5D Mesh-Rigged Shader Engine)",
+  "style": "Semi-Realistic 2D Anime (Indian Epic / Painterly Cel)",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "duration_seconds": 76.199,
+  "preview_range": [16.10, 26.50],
+  "preview_rationale": "Representative 10.4s clip containing the hardest Option 2 WebGL 2.5D mesh-rigged sequence: Garuda with articulated flapping split-wing shader soaring over misty Western Ghats, Vasuki undulating along a traveling sine-wave spine mesh, 3D multi-plane parallax clouds, volumetric sunbeams, monsoon rain, transition into Biladwara Cave tapasya, and synced Kannada captions + audio mix.",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.00,
+      "end": 9.80,
+      "title": "Garuda Stambha Hook",
+      "assets": ["bg_temple_dusk"],
+      "camera": "Low-angle 3D dolly push + gentle tilt-up past silver Garuda Stambha",
+      "motion": "Monsoon rain planes, wet courtyard shimmer shader, drifting incense wisps, flickering diya halos, parting twilight clouds"
+    },
+    {
+      "id": "S02",
+      "start": 9.80,
+      "end": 16.10,
+      "title": "Vasuki Sanctum Mystery",
+      "assets": ["bg_vasuki_sanctum"],
+      "camera": "Dramatic slow 3D zoom into dark granite sanctum doorway",
+      "motion": "Subtle serpent breathing/hood pulse vertex shader on Vasuki, glowing amber eye pulse, emerald venom-mist particles, flickering oil lamps"
+    },
+    {
+      "id": "S03",
+      "start": 16.10,
+      "end": 24.72,
+      "title": "Garuda Chases Vasuki Across Western Ghats",
+      "assets": ["bg_ghats_sky_clean", "sprite_garuda", "sprite_vasuki"],
+      "camera": "Dynamic 3D sweeping parallax pan & push tracking chase",
+      "motion": "Split-wing aerodynamic flapping shader on Garuda diving diagonally across 3D sky, traveling S-wave slithering spine mesh on Vasuki escaping across misty cliffs, slanted monsoon rain, volumetric golden sunbeams, drifting fog layers"
+    },
+    {
+      "id": "S04",
+      "start": 24.72,
+      "end": 32.98,
+      "title": "Biladwara Cave Tapasya",
+      "assets": ["bg_biladwara_inner"],
+      "camera": "Slow reverent 3D crane descend toward Shivalinga & Vasuki",
+      "motion": "Soft breathing wave on Vasuki's coiled hoods, shimmering cave shaft dust motes, dripping stalactite water streaks, rippling sacred puddle reflection, warm diya flicker"
+    },
+    {
+      "id": "S05",
+      "start": 32.98,
+      "end": 41.70,
+      "title": "Subrahmanya Arrives at Kumara Parvatha",
+      "assets": ["bg_subrahmanya_crest"],
+      "camera": "Heroic low-angle 3D rise + subtle orbit revealing dawn valley",
+      "motion": "Weighted cloth-wave shader on crimson/gold silk angavastra & hair, pulsing golden divine flame aura around Vel blade, drifting mountain clouds, golden embers"
+    },
+    {
+      "id": "S06",
+      "start": 41.70,
+      "end": 48.58,
+      "title": "Washing the Vel — Birth of Kumaradhara",
+      "assets": ["bg_kumaradhara_vel"],
+      "camera": "Dynamic 3D push-in toward glowing Vel meeting water rapids",
+      "motion": "Custom GLSL animated flowing water ripple & foam caustic shader across rapids, rising golden steam wisps, sparkling divine splash droplets, cloth breeze wave"
+    },
+    {
+      "id": "S07",
+      "start": 48.58,
+      "end": 60.32,
+      "title": "Eternal Abhaya Blessing at Biladwara",
+      "assets": ["bg_biladwara_abhaya"],
+      "camera": "Gentle 3D dolly push + warm divine light bloom during quote",
+      "motion": "Silk cloth-wave shader, living breathing ribcage pulse, Kumaradhara foreground water ripple shader, radiant golden halo expansion at 53.70s Abhaya line, floating temple motes"
+    },
+    {
+      "id": "S08",
+      "start": 60.32,
+      "end": 67.38,
+      "title": "Shesha Parvatha Standing Guard",
+      "assets": ["bg_temple_dusk"],
+      "camera": "Majestic vertical tilt-up from temple spire to Shesha Parvatha ridge",
+      "motion": "Parting golden-blue cloud mist across the 7-hooded mountain ridge, soft sunlit god-ray sweep, drifting incense smoke, calm monsoon drizzle"
+    },
+    {
+      "id": "S09",
+      "start": 67.38,
+      "end": 76.199,
+      "title": "Adi Subrahmanya Valmika & Moola Mrittika",
+      "assets": ["bg_adi_valmika"],
+      "camera": "Slow reverent 3D push-in settling gently on the sacred anthill",
+      "motion": "Flickering brass deepa reflections on granite floor, curling camphor smoke wisps, soft golden sunbeams & drifting flower/light motes, smooth closing vignette & subtle location tag"
+    }
+  ]
+}
