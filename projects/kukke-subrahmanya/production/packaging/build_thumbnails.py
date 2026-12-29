@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright
 PKG = Path(__file__).resolve().parent
 HERO_BG = "../source/assets/bg/bg_vasuki_garuda_combo.jpg"
 AERIAL = "./kukke_temple_aerial_real.jpg"
-FRONT = "./kukke_temple_front_real.jpg"
+FRONT = "./kukke_temple_front_2d.jpg"
 
 HTML_SHORTS = f"""<!DOCTYPE html><html lang="kn"><head><meta charset="utf-8"><style>
 *{{box-sizing:border-box;margin:0;padding:0}}
