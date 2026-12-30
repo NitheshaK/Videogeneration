@@ -13,3 +13,11 @@ projects/*/production/previews/frames_*/
 projects/*/production/final/frames_*/
 projects/*/production/qa/full_frames/
 projects/*/production/qa/preview_frames/
+projects/*/inputs/clips.zip
+projects/*/inputs/raw_clips/
+projects/*/inputs/clean_clips/
+projects/*/qa/raw_checks/
+projects/*/qa/wm_crops/
+projects/*/qa/inpaint_test/
+projects/*/qa/final_checks/
+projects/*/qa/uncropped_checks/
